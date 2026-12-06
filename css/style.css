@@ -571,6 +571,7 @@ a {
 
 .back-to-top-fab:hover {
   background-color: var(--accent-yellow);
+  transform: translateY(-3px);
   color: #080808;
   border-color: #080808;
 }
