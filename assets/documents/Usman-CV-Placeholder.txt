@@ -1,0 +1,10 @@
+USMAN — CREATIVE FRONTEND DEVELOPER & WEB DESIGNER
+=====================================================
+
+[PLACEHOLDER CV DOCUMENT]
+Replace this file with your real PDF resume (e.g., Usman-CV.pdf) inside
+assets/documents/ and update the Download CV href in index.html and about.html.
+
+Name: Usman
+Role: Creative Frontend Developer & Web Designer
+Core Skills: HTML5, CSS3, JavaScript, Bootstrap 5, Responsive Design, UI/UX Design, Git & GitHub, Animation Libraries

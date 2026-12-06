@@ -1,0 +1,14 @@
+{
+  "name": "usman-awwwards-portfolio",
+  "version": "1.0.0",
+  "description": "Typography-driven multi-page developer portfolio for Usman with secure backend email delivery.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "nodemailer": "^6.9.14"
+  }
+}

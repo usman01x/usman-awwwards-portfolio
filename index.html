@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Usman | Creative Frontend Developer &amp; Web Designer</title>
+  <meta name="description" content="Typography-driven portfolio of Usman — Creative Frontend Developer & Web Designer building modern, interactive, and visually striking digital experiences.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Syne, Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+  <div class="aww-loader" id="pageLoader" role="status" aria-label="Loading portfolio">
+    <span class="aww-loader-text">USMAN</span>
+  </div>
+
+  <!-- Custom Interactive Cursor Follower -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-circle" id="cursorCircle" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar navbar-expand-lg sticky-top aww-navbar" id="mainNavbar">
+    <div class="container py-1">
+      <a class="aww-brand" href="index.html">
+        <span class="brand-dot-blue" aria-hidden="true"></span>
+        <span>Usman</span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle color theme">
+          <i class="fa-solid fa-moon" id="themeToggleIcon"></i>
+        </button>
+
+        <button type="button" class="btn-aww-primary py-2 px-3 small d-none d-md-inline-flex magnetic-btn" data-open-global-contact>
+          <i class="fa-solid fa-paper-plane"></i>
+          <span>Contact</span>
+        </button>
+
+        <button
+          class="navbar-toggler aww-toggler d-lg-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <nav class="collapse navbar-collapse order-lg-2" id="navMenu" aria-label="Primary Navigation">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link aww-nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link aww-nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link aww-nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link aww-nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link aww-nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link aww-nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         HERO SECTION
+         ==================================================================== -->
+    <section class="aww-hero" id="home">
+      <div class="hero-abstract-orb orb-blue" aria-hidden="true"></div>
+      <div class="hero-abstract-orb orb-yellow" aria-hidden="true"></div>
+      <div class="hero-abstract-orb orb-pink" aria-hidden="true"></div>
+
+      <div class="container aww-hero-content">
+        <div class="row align-items-center gy-5">
+          <div class="col-12 col-lg-7">
+            <div class="availability-badge mb-4 hero-stagger">
+              <span class="avail-dot" aria-hidden="true"></span>
+              <span>Available for Freelance Work</span>
+            </div>
+
+            <p class="font-space fw-bold text-uppercase mb-2 hero-stagger">
+              Hi, I'm <span class="hero-highlight-blue">Usman</span>. &mdash; Creative Frontend Developer &amp; Web Designer
+            </p>
+
+            <h1 class="hero-headline-mega mb-4 hero-stagger">
+              Designing Digital Experiences That Make An <span class="hero-highlight-blue">Impact.</span>
+            </h1>
+
+            <p class="lead text-muted-aww mb-4 col-lg-10 hero-stagger">
+              I build modern, responsive, interactive, and visually stunning digital experiences
+              that combine creativity with technology.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4 hero-stagger">
+              <a href="projects.html" class="btn-aww-primary magnetic-btn">
+                <span>Explore My Work</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <button type="button" class="btn-aww-outline magnetic-btn" data-open-global-contact>
+                <span>Let's Talk</span>
+              </button>
+            </div>
+
+            <a href="#about" class="d-inline-flex align-items-center gap-2 small fw-bold text-uppercase hero-stagger">
+              <i class="fa-solid fa-arrow-down text-primary"></i>
+              <span>Scroll Down</span>
+            </a>
+          </div>
+
+          <div class="col-12 col-lg-5 hero-stagger">
+            <div class="hero-profile-card">
+              <span class="floating-ui-badge float-badge-top">UI/UX &amp; Motion</span>
+              <img src="assets/images/profile-placeholder.png" alt="Replaceable Swiss editorial profile visual for Usman">
+              <span class="floating-ui-badge float-badge-bottom">Frontend Craft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ABOUT ME SECTION
+         ==================================================================== -->
+    <section class="aww-section aww-section-alt" id="about">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-12 col-lg-5 reveal">
+            <div class="hero-profile-card">
+              <img src="assets/images/profile-placeholder.png" alt="Usman profile image placeholder" loading="lazy">
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-7 reveal">
+            <span class="swiss-kicker accent-pill-yellow mb-3">About Me</span>
+            <h2 class="swiss-title mb-4">More Than Just Code. I Create Experiences.</h2>
+
+            <p class="fs-5 fw-semibold mb-3">
+              I'm Usman, a passionate Web Developer focused on creating beautiful, functional,
+              and user-friendly websites. I love transforming ideas into modern digital experiences
+              through creative design, clean code, and thoughtful interactions.
+            </p>
+
+            <p class="text-muted-aww mb-4">
+              My approach blends bold Swiss typographic hierarchy, responsive Bootstrap 5 grids,
+              GSAP scroll choreography, and accessible engineering.
+            </p>
+
+            <div class="row g-3 mb-4">
+              <div class="col-6 col-sm-4">
+                <div class="aww-card p-3">
+                  <div class="h3 fw-bold mb-0">0+</div>
+                  <div class="small text-muted-aww">Years (Editable)</div>
+                </div>
+              </div>
+              <div class="col-6 col-sm-4">
+                <div class="aww-card p-3">
+                  <div class="h3 fw-bold mb-0">0+</div>
+                  <div class="small text-muted-aww">Projects (Editable)</div>
+                </div>
+              </div>
+              <div class="col-12 col-sm-4">
+                <div class="aww-card p-3">
+                  <div class="h3 fw-bold mb-0">100%</div>
+                  <div class="small text-muted-aww">Responsive Focus</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a href="assets/documents/Usman-CV-Placeholder.txt" download="Usman-CV-Placeholder.txt" class="btn-aww-primary magnetic-btn">
+                <i class="fa-solid fa-file-arrow-down"></i>
+                <span>Download CV (Placeholder)</span>
+              </a>
+              <a href="about.html" class="btn-aww-outline magnetic-btn">
+                <span>Read Full Bio</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SERVICES SECTION
+         ==================================================================== -->
+    <section class="aww-section" id="services">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5 gap-3 reveal">
+          <div>
+            <span class="swiss-kicker accent-pill-pink mb-3">Services</span>
+            <h2 class="swiss-title mb-0">What I Can Build</h2>
+          </div>
+          <p class="text-muted-aww col-md-5 mb-0">
+            High-impact digital design and clean frontend engineering built for speed and clarity.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="aww-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <span class="service-num-big">01</span>
+                <i class="fa-solid fa-code fs-4"></i>
+              </div>
+              <h3 class="h4 fw-bold mb-2">Frontend Development</h3>
+              <p class="small text-muted-aww mb-0">Clean semantic HTML5, modular CSS3, and ES6+ Vanilla JavaScript.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="aww-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <span class="service-num-big">02</span>
+                <i class="fa-solid fa-pen-nib fs-4"></i>
+              </div>
+              <h3 class="h4 fw-bold mb-2">Website Design</h3>
+              <p class="small text-muted-aww mb-0">Bold editorial layouts, vibrant accents, and clear visual hierarchy.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="aww-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <span class="service-num-big">03</span>
+                <i class="fa-solid fa-mobile-screen-button fs-4"></i>
+              </div>
+              <h3 class="h4 fw-bold mb-2">Responsive Web Development</h3>
+              <p class="small text-muted-aww mb-0">Fluid Bootstrap 5 grids tailored for phones, tablets, laptops, and 4K screens.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="aww-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <span class="service-num-big">04</span>
+                <i class="fa-solid fa-rocket fs-4"></i>
+              </div>
+              <h3 class="h4 fw-bold mb-2">Landing Page Development</h3>
+              <p class="small text-muted-aww mb-0">Focused single-page narratives engineered to captivate visitors immediately.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="aww-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <span class="service-num-big">05</span>
+                <i class="fa-solid fa-sliders fs-4"></i>
+              </div>
+              <h3 class="h4 fw-bold mb-2">Website Redesign</h3>
+              <p class="small text-muted-aww mb-0">Transforming outdated sites with modern typography, themes, and accessibility.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="aww-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <span class="service-num-big">06</span>
+                <i class="fa-solid fa-wand-magic-sparkles fs-4"></i>
+              </div>
+              <h3 class="h4 fw-bold mb-2">Interactive UI Development</h3>
+              <p class="small text-muted-aww mb-0">GSAP motion, custom cursor followers, and tactile hover micro-interactions.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SKILLS & TECHNOLOGIES (NO FAKE PERCENTAGES)
+         ==================================================================== -->
+    <section class="aww-section aww-section-alt" id="skills">
+      <div class="container">
+        <div class="mb-5 reveal">
+          <span class="swiss-kicker accent-pill-blue mb-3">Toolkit</span>
+          <h2 class="swiss-title">Skills &amp; Technologies</h2>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-12 col-sm-6 col-lg-3 reveal">
+            <div class="aww-card skill-badge-card">
+              <span class="skill-icon-circle accent-pill-blue"><i class="fa-brands fa-html5"></i></span>
+              <div><h3 class="h6 fw-bold mb-0">HTML5</h3><span class="small text-muted-aww">Semantic Markup</span></div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 reveal">
+            <div class="aww-card skill-badge-card">
+              <span class="skill-icon-circle accent-pill-yellow"><i class="fa-brands fa-css3-alt"></i></span>
+              <div><h3 class="h6 fw-bold mb-0">CSS3</h3><span class="small text-muted-aww">Grid &amp; Keyframes</span></div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 reveal">
+            <div class="aww-card skill-badge-card">
+              <span class="skill-icon-circle accent-pill-pink"><i class="fa-brands fa-js"></i></span>
+              <div><h3 class="h6 fw-bold mb-0">JavaScript</h3><span class="small text-muted-aww">ES6+ Interactions</span></div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 reveal">
+            <div class="aww-card skill-badge-card">
+              <span class="skill-icon-circle accent-pill-blue"><i class="fa-brands fa-bootstrap"></i></span>
+              <div><h3 class="h6 fw-bold mb-0">Bootstrap 5</h3><span class="small text-muted-aww">Responsive Systems</span></div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 reveal">
+            <div class="aww-card skill-badge-card">
+              <span class="skill-icon-circle accent-pill-yellow"><i class="fa-solid fa-display"></i></span>
+              <div><h3 class="h6 fw-bold mb-0">Responsive Design</h3><span class="small text-muted-aww">Multi-Device Fit</span></div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 reveal">
+            <div class="aww-card skill-badge-card">
+              <span class="skill-icon-circle accent-pill-pink"><i class="fa-solid fa-bezier-curve"></i></span>
+              <div><h3 class="h6 fw-bold mb-0">UI/UX Design</h3><span class="small text-muted-aww">Visual Hierarchy</span></div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 reveal">
+            <div class="aww-card skill-badge-card">
+              <span class="skill-icon-circle accent-pill-blue"><i class="fa-brands fa-git-alt"></i></span>
+              <div><h3 class="h6 fw-bold mb-0">Git &amp; GitHub</h3><span class="small text-muted-aww">Version Control</span></div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 reveal">
+            <div class="aww-card skill-badge-card">
+              <span class="skill-icon-circle accent-pill-yellow"><i class="fa-solid fa-bolt"></i></span>
+              <div><h3 class="h6 fw-bold mb-0">Animation Libraries</h3><span class="small text-muted-aww">GSAP &amp; ScrollTrigger</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         FEATURED PROJECTS (6 EDITABLE CARDS)
+         ==================================================================== -->
+    <section class="aww-section" id="projects">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5 gap-3 reveal">
+          <div>
+            <span class="swiss-kicker accent-pill-blue mb-3">Selected Work</span>
+            <h2 class="swiss-title mb-0">Featured Projects</h2>
+          </div>
+          <a href="projects.html" class="btn-aww-outline magnetic-btn">
+            <span>View All Projects</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-lg-7 reveal">
+            <article class="aww-card project-card h-100 d-flex flex-column">
+              <div class="project-thumb-wrap">
+                <img src="assets/images/project-1.png" alt="Kinetic Studio placeholder project" loading="lazy">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="small fw-bold text-uppercase mb-1">Creative Agency &bull; Editable Demo</span>
+                <h3 class="h4 fw-bold mb-2">Kinetic Studio</h3>
+                <p class="small text-muted-aww mb-3 flex-grow-1">Editable showcase concept featuring asymmetrical Swiss grids and scroll choreography.</p>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag-pill">HTML5</span><span class="tech-tag-pill">CSS3</span><span class="tech-tag-pill">GSAP</span>
+                </div>
+                <div class="d-flex gap-2">
+                  <a href="#projects" class="btn-aww-primary py-2 px-3 small flex-grow-1 project-demo-link" data-url="" data-project="Kinetic Studio">Live Demo</a>
+                  <a href="#projects" class="btn-aww-outline py-2 px-3 small project-demo-link" data-url="" data-project="Kinetic Studio (Source)">Source Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-lg-5 reveal">
+            <article class="aww-card project-card h-100 d-flex flex-column">
+              <div class="project-thumb-wrap">
+                <img src="assets/images/project-2.png" alt="Solar Typography placeholder project" loading="lazy">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="small fw-bold text-uppercase mb-1">Editorial &bull; Editable Demo</span>
+                <h3 class="h4 fw-bold mb-2">Solar Typography</h3>
+                <p class="small text-muted-aww mb-3 flex-grow-1">Editable web concept focused on expressive headings and high-contrast yellow accents.</p>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag-pill">Bootstrap 5</span><span class="tech-tag-pill">JavaScript</span>
+                </div>
+                <div class="d-flex gap-2">
+                  <a href="#projects" class="btn-aww-primary py-2 px-3 small flex-grow-1 project-demo-link" data-url="" data-project="Solar Typography">Live Demo</a>
+                  <a href="#projects" class="btn-aww-outline py-2 px-3 small project-demo-link" data-url="" data-project="Solar Typography (Source)">Source Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="aww-card project-card h-100 d-flex flex-column">
+              <div class="project-thumb-wrap">
+                <img src="assets/images/project-3.png" alt="Pulse Commerce placeholder project" loading="lazy">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="small fw-bold text-uppercase mb-1">Commerce &bull; Editable Demo</span>
+                <h3 class="h5 fw-bold mb-2">Pulse Commerce</h3>
+                <p class="small text-muted-aww mb-3 flex-grow-1">Interactive product grid concept with smooth hover zoom and responsive cards.</p>
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="tech-tag-pill">UI/UX</span><span class="tech-tag-pill">CSS3</span>
+                </div>
+                <div class="d-flex gap-2">
+                  <a href="#projects" class="btn-aww-primary py-2 px-3 small flex-grow-1 project-demo-link" data-url="" data-project="Pulse Commerce">Live Demo</a>
+                  <a href="#projects" class="btn-aww-outline py-2 px-3 small project-demo-link" data-url="" data-project="Pulse Commerce (Source)">Source</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="aww-card project-card h-100 d-flex flex-column">
+              <div class="project-thumb-wrap">
+                <img src="assets/images/project-4.png" alt="Swiss Grid System placeholder project" loading="lazy">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="small fw-bold text-uppercase mb-1">Design System &bull; Editable Demo</span>
+                <h3 class="h5 fw-bold mb-2">Swiss Grid System</h3>
+                <p class="small text-muted-aww mb-3 flex-grow-1">Modular responsive layout architecture engineered for fast editorial publishing.</p>
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="tech-tag-pill">Bootstrap 5</span><span class="tech-tag-pill">HTML5</span>
+                </div>
+                <div class="d-flex gap-2">
+                  <a href="#projects" class="btn-aww-primary py-2 px-3 small flex-grow-1 project-demo-link" data-url="" data-project="Swiss Grid System">Live Demo</a>
+                  <a href="#projects" class="btn-aww-outline py-2 px-3 small project-demo-link" data-url="" data-project="Swiss Grid System (Source)">Source</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="aww-card project-card h-100 d-flex flex-column">
+              <div class="project-thumb-wrap">
+                <img src="assets/images/project-5.png" alt="Forma Archive placeholder project" loading="lazy">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="small fw-bold text-uppercase mb-1">Showcase &bull; Editable Demo</span>
+                <h3 class="h5 fw-bold mb-2">Forma Archive</h3>
+                <p class="small text-muted-aww mb-3 flex-grow-1">Minimalist archive layout showcasing dark/light theme transitions and clean spacing.</p>
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="tech-tag-pill">JavaScript</span><span class="tech-tag-pill">CSS3</span>
+                </div>
+                <div class="d-flex gap-2">
+                  <a href="#projects" class="btn-aww-primary py-2 px-3 small flex-grow-1 project-demo-link" data-url="" data-project="Forma Archive">Live Demo</a>
+                  <a href="#projects" class="btn-aww-outline py-2 px-3 small project-demo-link" data-url="" data-project="Forma Archive (Source)">Source</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 reveal">
+            <article class="aww-card project-card overflow-hidden">
+              <div class="row g-0 align-items-center">
+                <div class="col-12 col-lg-5 project-thumb-wrap rounded-0">
+                  <img src="assets/images/project-6.png" alt="Chroma Motion placeholder project" loading="lazy">
+                </div>
+                <div class="col-12 col-lg-7 p-4 p-md-5">
+                  <span class="small fw-bold text-uppercase d-block mb-1">Interactive &bull; Editable Demo</span>
+                  <h3 class="h3 fw-bold mb-2">Chroma Motion Landing</h3>
+                  <p class="text-muted-aww mb-3">
+                    Full-width featured placeholder concept demonstrating smooth GSAP ScrollTrigger choreography and tactile micro-interactions.
+                  </p>
+                  <div class="d-flex flex-wrap gap-2 mb-4">
+                    <span class="tech-tag-pill">GSAP</span><span class="tech-tag-pill">ScrollTrigger</span><span class="tech-tag-pill">Vanilla JS</span>
+                  </div>
+                  <div class="d-flex flex-wrap gap-2">
+                    <a href="#projects" class="btn-aww-primary py-2 px-4 small project-demo-link" data-url="" data-project="Chroma Motion Landing">Live Demo</a>
+                    <a href="#projects" class="btn-aww-outline py-2 px-4 small project-demo-link" data-url="" data-project="Chroma Motion Landing (Source)">Source Code</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="alert alert-info mt-4 d-none" id="projectPlaceholderNotice" role="status"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PROCESS TIMELINE (01 - 05)
+         ==================================================================== -->
+    <section class="aww-section aww-section-alt" id="process">
+      <div class="container">
+        <div class="mb-5 reveal">
+          <span class="swiss-kicker accent-pill-yellow mb-3">Workflow</span>
+          <h2 class="swiss-title">My Process</h2>
+        </div>
+
+        <div class="process-list">
+          <div class="row align-items-center process-step-row reveal">
+            <div class="col-3 col-md-2"><span class="process-num">01</span></div>
+            <div class="col-9 col-md-4"><h3 class="h4 fw-bold mb-0">Discover</h3></div>
+            <div class="col-12 col-md-6 text-muted-aww mt-2 mt-md-0">Understanding goals, target audience, and visual direction before writing code.</div>
+          </div>
+
+          <div class="row align-items-center process-step-row reveal">
+            <div class="col-3 col-md-2"><span class="process-num">02</span></div>
+            <div class="col-9 col-md-4"><h3 class="h4 fw-bold mb-0">Plan</h3></div>
+            <div class="col-12 col-md-6 text-muted-aww mt-2 mt-md-0">Structuring page hierarchy, responsive breakpoints, and clean modular files.</div>
+          </div>
+
+          <div class="row align-items-center process-step-row reveal">
+            <div class="col-3 col-md-2"><span class="process-num">03</span></div>
+            <div class="col-9 col-md-4"><h3 class="h4 fw-bold mb-0">Design</h3></div>
+            <div class="col-12 col-md-6 text-muted-aww mt-2 mt-md-0">Crafting bold typography, balanced whitespace, and accessible color contrast.</div>
+          </div>
+
+          <div class="row align-items-center process-step-row reveal">
+            <div class="col-3 col-md-2"><span class="process-num">04</span></div>
+            <div class="col-9 col-md-4"><h3 class="h4 fw-bold mb-0">Develop</h3></div>
+            <div class="col-12 col-md-6 text-muted-aww mt-2 mt-md-0">Building semantic HTML5, responsive Bootstrap/CSS grids, and smooth JS interactions.</div>
+          </div>
+
+          <div class="row align-items-center process-step-row reveal">
+            <div class="col-3 col-md-2"><span class="process-num">05</span></div>
+            <div class="col-9 col-md-4"><h3 class="h4 fw-bold mb-0">Launch</h3></div>
+            <div class="col-12 col-md-6 text-muted-aww mt-2 mt-md-0">Verifying cross-device responsiveness, keyboard accessibility, and fast loading.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TESTIMONIALS (CLEARLY MARKED SAMPLE PLACEHOLDERS)
+         ==================================================================== -->
+    <section class="aww-section" id="testimonials">
+      <div class="container">
+        <div class="mb-5 reveal">
+          <span class="swiss-kicker accent-pill-pink mb-3">Sample Placeholders</span>
+          <h2 class="swiss-title">Client Feedback Templates</h2>
+          <p class="text-muted-aww mb-0">Replace these sample placeholder cards with verified testimonials once available.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 reveal">
+            <blockquote class="aww-card p-4 h-100 mb-0">
+              <p class="fs-5 fw-medium mb-3">
+                "[Sample Placeholder] Replace this quote with genuine feedback from a collaborator or client after project delivery."
+              </p>
+              <footer class="small text-muted-aww">&mdash; Sample Placeholder Entry 01 (Editable)</footer>
+            </blockquote>
+          </div>
+
+          <div class="col-12 col-md-6 reveal">
+            <blockquote class="aww-card p-4 h-100 mb-0">
+              <p class="fs-5 fw-medium mb-3">
+                "[Sample Placeholder] Add verified project feedback highlighting design precision, responsiveness, and communication."
+              </p>
+              <footer class="small text-muted-aww">&mdash; Sample Placeholder Entry 02 (Editable)</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CONTACT CTA SECTION
+         ==================================================================== -->
+    <section class="aww-section aww-section-alt" id="contact">
+      <div class="container">
+        <div class="aww-card p-4 p-md-5 text-center reveal">
+          <span class="swiss-kicker accent-pill-yellow mb-3">Let's Collaborate</span>
+          <h2 class="swiss-title mb-3">Have A Project In Mind? Let's Make It Happen.</h2>
+          <p class="lead text-muted-aww mx-auto col-lg-7 mb-4">
+            Send a direct message anytime using the minimalist contact popup, or connect via email and social channels.
+          </p>
+
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <button type="button" class="btn-aww-primary magnetic-btn" data-open-global-contact>
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Send a Message</span>
+            </button>
+            <a href="contact.html" class="btn-aww-outline magnetic-btn">
+              <span>Contact Page</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="aww-footer py-5">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-12 col-md-4">
+          <a class="aww-brand" href="index.html">
+            <span class="brand-dot-blue" aria-hidden="true"></span>
+            <span>Usman</span>
+          </a>
+          <p class="small text-muted-aww mt-2 mb-0">Creative Frontend Developer &amp; Web Designer.</p>
+        </div>
+
+        <div class="col-12 col-md-4 text-md-center">
+          <div class="d-inline-flex flex-wrap gap-3 small fw-semibold">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 d-flex justify-content-md-end gap-2">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="pt-4 mt-4 border-top small text-muted-aww d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>&copy; <span id="copyrightYear">2026</span> Usman. All rights reserved.</span>
+        <span>Typography-Driven Portfolio</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back To Top Button -->
+  <button type="button" class="back-to-top-fab" id="backToTopBtn" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Global Floating Contact Button -->
+  <button type="button" class="global-contact-fab magnetic-btn" id="globalContactFab" data-open-global-contact aria-label="Open quick message modal">
+    <i class="fa-solid fa-comment-dots"></i>
+    <span>Contact</span>
+  </button>
+
+  <!-- Global Minimalist Contact Modal (ONLY 1 message textarea, 1 Send Message button, 1 close button) -->
+  <div class="modal fade" id="globalContactModal" tabindex="-1" aria-labelledby="globalContactLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content aww-modal-content p-3 p-md-4">
+        <div class="modal-header border-0 pb-2">
+          <h2 class="modal-title h4 fw-bold mb-0" id="globalContactLabel">Send a Message to Usman</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-2">
+          <form id="globalMessageForm" novalidate>
+            <div class="mb-3">
+              <label for="globalMessageInput" class="visually-hidden">Your Message</label>
+              <textarea
+                id="globalMessageInput"
+                class="form-control aww-textarea"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-aww-primary w-100" id="globalSendBtn">
+              <span id="globalSendLabel">Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+            <div class="alert mt-3 mb-0 small d-none" id="globalContactFeedback" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Libraries & Modular Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/back-to-top.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

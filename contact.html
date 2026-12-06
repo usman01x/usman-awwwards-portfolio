@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Usman | Creative Frontend Developer &amp; Web Designer</title>
+  <meta name="description" content="Get in touch with Usman for creative frontend development and web design collaborations.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-circle" id="cursorCircle" aria-hidden="true"></div>
+
+  <header class="navbar navbar-expand-lg sticky-top aww-navbar" id="mainNavbar">
+    <div class="container py-1">
+      <a class="aww-brand" href="index.html">
+        <span class="brand-dot-blue" aria-hidden="true"></span>
+        <span>Usman</span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle color theme">
+          <i class="fa-solid fa-moon" id="themeToggleIcon"></i>
+        </button>
+
+        <button type="button" class="btn-aww-primary py-2 px-3 small d-none d-md-inline-flex magnetic-btn" data-open-global-contact>
+          <i class="fa-solid fa-paper-plane"></i>
+          <span>Contact</span>
+        </button>
+
+        <button class="navbar-toggler aww-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <nav class="collapse navbar-collapse order-lg-2" id="navMenu" aria-label="Primary Navigation">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link aww-nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link aww-nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link aww-nav-link" href="index.html#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link aww-nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link aww-nav-link" href="index.html#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link aww-nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="aww-section">
+      <div class="container">
+        <div class="row gy-5 align-items-center">
+          <div class="col-12 col-lg-7 reveal">
+            <span class="swiss-kicker accent-pill-pink mb-3">Contact Usman</span>
+            <h1 class="swiss-title mb-4">Have A Project In Mind? Let's Make It Happen.</h1>
+            <p class="lead text-muted-aww mb-4">
+              Click below to send a direct message immediately through the minimalist contact popup,
+              or reach out using the social and email channels listed here.
+            </p>
+
+            <button type="button" class="btn-aww-primary magnetic-btn mb-4" data-open-global-contact>
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Open Minimalist Message Box</span>
+            </button>
+          </div>
+
+          <div class="col-12 col-lg-5 reveal">
+            <div class="aww-card p-4">
+              <h2 class="h5 fw-bold mb-3">Direct Channels</h2>
+              <div class="d-flex flex-column gap-3">
+                <a href="mailto:your-email@example.com" class="btn-aww-outline justify-content-start">
+                  <i class="fa-solid fa-envelope"></i>
+                  <span>your-email@example.com</span>
+                </a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn-aww-outline justify-content-start">
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn-aww-outline justify-content-start">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="btn-aww-outline justify-content-start">
+                  <i class="fa-brands fa-instagram"></i>
+                  <span>Instagram</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="aww-footer py-5">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-12 col-md-4">
+          <a class="aww-brand" href="index.html"><span class="brand-dot-blue"></span><span>Usman</span></a>
+          <p class="small text-muted-aww mt-2 mb-0">Creative Frontend Developer &amp; Web Designer.</p>
+        </div>
+        <div class="col-12 col-md-4 text-md-center">
+          <div class="d-inline-flex flex-wrap gap-3 small fw-semibold">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div class="col-12 col-md-4 d-flex justify-content-md-end gap-2">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="pt-4 mt-4 border-top small text-muted-aww d-flex justify-content-between">
+        <span>&copy; <span id="copyrightYear">2026</span> Usman. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top-fab" id="backToTopBtn" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <button type="button" class="global-contact-fab magnetic-btn" id="globalContactFab" data-open-global-contact aria-label="Open quick message modal">
+    <i class="fa-solid fa-comment-dots"></i><span>Contact</span>
+  </button>
+
+  <div class="modal fade" id="globalContactModal" tabindex="-1" aria-labelledby="globalContactLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content aww-modal-content p-3 p-md-4">
+        <div class="modal-header border-0 pb-2">
+          <h2 class="modal-title h4 fw-bold mb-0" id="globalContactLabel">Send a Message to Usman</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-2">
+          <form id="globalMessageForm" novalidate>
+            <div class="mb-3">
+              <label for="globalMessageInput" class="visually-hidden">Your Message</label>
+              <textarea id="globalMessageInput" class="form-control aww-textarea" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn-aww-primary w-100" id="globalSendBtn">
+              <span id="globalSendLabel">Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div class="alert mt-3 mb-0 small d-none" id="globalContactFeedback" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/back-to-top.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

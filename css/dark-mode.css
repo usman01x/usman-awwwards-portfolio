@@ -1,0 +1,32 @@
+/* ==========================================================================
+   USMAN — DARK MODE STYLESHEET ([data-theme="dark"])
+   Deep Black (#080808), White Typography, Dark Surfaces, Tuned Accents
+   ========================================================================== */
+
+[data-theme="dark"] {
+  --bg-main: #080808;
+  --bg-card: #121214;
+  --bg-alt: #0E0E10;
+  --bg-nav: rgba(8, 8, 8, 0.84);
+  --bg-input: #0A0A0C;
+
+  --ink-main: #F5F5F3;
+  --ink-muted: #A1A1AA;
+
+  --accent-blue: #4D5BFF;
+  --accent-yellow: #FFD600;
+  --accent-pink: #FF70D9;
+
+  --border-light: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.34);
+
+  --shadow-swiss: 0 22px 54px rgba(0, 0, 0, 0.65);
+}
+
+[data-theme="dark"] .aww-navbar .navbar-collapse {
+  background-color: var(--bg-card);
+}
+
+[data-theme="dark"] .btn-close {
+  filter: invert(1);
+}

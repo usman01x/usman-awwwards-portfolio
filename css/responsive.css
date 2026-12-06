@@ -1,0 +1,50 @@
+/* ==========================================================================
+   USMAN — RESPONSIVE RULES & TOUCH DEVICE OVERRIDES
+   ========================================================================== */
+
+@media (hover: none), (pointer: coarse), (max-width: 991.98px) {
+  .cursor-dot,
+  .cursor-circle {
+    display: none !important;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .aww-hero {
+    min-height: auto;
+    padding: 3rem 0 3.75rem;
+  }
+
+  .navbar-collapse {
+    margin-top: 0.75rem;
+    padding: 1rem;
+    border-radius: 16px;
+    border: 1px solid var(--border-light);
+    background-color: var(--bg-card);
+  }
+
+  .float-badge-top {
+    left: 0.5rem;
+    top: 0.75rem;
+  }
+
+  .float-badge-bottom {
+    right: 0.5rem;
+    bottom: 0.75rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .global-contact-fab {
+    right: 1rem;
+    bottom: 1rem;
+    padding: 0.78rem 1.2rem;
+  }
+
+  .back-to-top-fab {
+    right: 1.15rem;
+    bottom: 4.9rem;
+    width: 42px;
+    height: 42px;
+  }
+}
