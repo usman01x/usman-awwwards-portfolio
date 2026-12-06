@@ -16,7 +16,8 @@
 
   --accent-blue: #2525FF;
   --accent-yellow: #FFD600;
-  --accent-pink: #FF70D9;
+  --accent-purple: #c456c4;
+  /* --accent-pink: #c456c4; */yes
   --border-light: #DCDCD8;
   --border-strong: #080808;
 
@@ -80,7 +81,7 @@ a {
   height: 3px;
   width: 0%;
   z-index: 1100;
-  background: linear-gradient(90deg, var(--accent-blue), var(--accent-pink), var(--accent-yellow));
+  background: linear-gradient(90deg, var(--accent-blue), var(--accent-purple), var(--accent-yellow));
   transition: width 0.08s linear;
 }
 
@@ -175,9 +176,9 @@ a {
 }
 
 .theme-toggle-btn {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  border-radius: 27%;
   border: 1px solid var(--border-light);
   background-color: var(--bg-card);
   color: var(--ink-main);
@@ -248,7 +249,7 @@ a {
 }
 
 .accent-pill-pink {
-  background-color: var(--accent-pink);
+  background-color: var(--accent-purple);
   color: #080808;
 }
 
@@ -357,7 +358,7 @@ a {
   height: 220px;
   top: 35%;
   left: -6%;
-  background-color: var(--accent-pink);
+  background-color: var(--accent-purple);
 }
 
 .aww-hero-content {
@@ -431,7 +432,7 @@ a {
 .float-badge-bottom {
   bottom: 1.5rem;
   right: -1rem;
-  background-color: var(--accent-pink);
+  background-color: var(--accent-purple);
   color: #080808;
 }
 
@@ -637,7 +638,7 @@ a {
   width: 52px;
   height: 52px;
   background-color: rgba(255, 112, 217, 0.22);
-  border-color: var(--accent-pink);
+  border-color: var(--accent-purple);
 }
 
 .cursor-circle.is-project {
