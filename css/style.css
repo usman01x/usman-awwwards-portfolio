@@ -17,7 +17,7 @@
   --accent-blue: #2525FF;
   --accent-yellow: #FFD600;
   --accent-purple: #c456c4;
-  /* --accent-pink: #c456c4; */yes
+  /* --accent-pink: #c456c4; */
   --border-light: #DCDCD8;
   --border-strong: #080808;
 
@@ -176,8 +176,8 @@ a {
 }
 
 .theme-toggle-btn {
-  width: 48px;
-  height: 48px;
+  width: 42px;
+  height: 42px;
   border-radius: 27%;
   border: 1px solid var(--border-light);
   background-color: var(--bg-card);
