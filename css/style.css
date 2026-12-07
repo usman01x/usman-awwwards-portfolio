@@ -570,10 +570,12 @@ a {
 }
 
 .back-to-top-fab:hover {
-  background-color: var(--accent-yellow);
-  transform: translateY(-3px);
+  background-color: var(--accent-blue);
+  transform: translateY(-5px);
   color: #080808;
   border-color: #080808;
+  backdrop-filter: blur(100px);
+  color: white;
 }
 
 .aww-modal-content {
