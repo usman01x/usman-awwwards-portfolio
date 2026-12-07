@@ -239,7 +239,7 @@ a {
 }
 
 .accent-pill-blue {
-  background-color: var(--accent-blue);
+  background-color: var(--accent-purple);
   color: #FFFFFF;
 }
 
@@ -342,7 +342,7 @@ a {
   height: 340px;
   top: -8%;
   right: 8%;
-  background-color: var(--accent-blue);
+  /* background-color: var(--accent-blue); */
 }
 
 .orb-yellow {
@@ -350,15 +350,15 @@ a {
   height: 240px;
   bottom: 4%;
   right: 22%;
-  background-color: var(--accent-yellow);
+  /* background-color: var(--accent-yellow); */
 }
 
-.orb-pink {
+.orb-purple {
   width: 220px;
   height: 220px;
   top: 35%;
   left: -6%;
-  background-color: var(--accent-purple);
+  /* background-color: var(--accent-purple); */
 }
 
 .aww-hero-content {
