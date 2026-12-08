@@ -15,9 +15,11 @@
   --ink-muted: #555553;
 
   --accent-blue: #2525FF;
-  --accent-yellow: #FFD600;
-  --accent-purple: #c456c4;
-  /* --accent-pink: #c456c4; */
+  --accent-purple: #7746A4;
+  --accent-orange: #DD4A26;
+  --accent-light: #00FFFF;
+  --accent-violet: #784BF7;
+  --accent-yellow: #E0CA1D;
   --border-light: #DCDCD8;
   --border-strong: #080808;
 
@@ -237,10 +239,25 @@ a {
 .text-muted-aww {
   color: var(--ink-muted);
 }
-
+/* 
 .accent-pill-blue {
+  background-color: var(--accent-blue);
+  color: #080808;
+} */
+
+.accent-pill-violet {
+  background-color: var(--accent-violet);
+  color: #080808;
+}
+
+.accent-pill-orange {
+  background-color: var(--accent-orange);
+  color: #080808;
+}
+
+.accent-pill-purple {
   background-color: var(--accent-purple);
-  color: #FFFFFF;
+  color: #080808;
 }
 
 .accent-pill-yellow {
@@ -248,8 +265,8 @@ a {
   color: #080808;
 }
 
-.accent-pill-pink {
-  background-color: var(--accent-purple);
+.accent-pill-light {
+  background-color: var(--accent-light);
   color: #080808;
 }
 
@@ -425,14 +442,14 @@ a {
 .float-badge-top {
   top: 1.5rem;
   left: -1rem;
-  background-color: var(--accent-yellow);
+  background-color: var(--accent-light);
   color: #080808;
 }
 
 .float-badge-bottom {
   bottom: 1.5rem;
   right: -1rem;
-  background-color: var(--accent-purple);
+  background-color: var(--accent-light);
   color: #080808;
 }
 
